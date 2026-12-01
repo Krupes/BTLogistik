@@ -727,9 +727,9 @@
 }
 
 .sidebar-mascot img {
-    width: 135px;
+    width: 230px;
     height: auto;
-    margin: -6px auto 10px;
+    margin: 0 auto;
     display: block;
     filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.5));
 }
@@ -767,7 +767,7 @@
         min-height: 290px;
     }
     .sidebar-sticky .glass-card:nth-child(3){
-        min-height: 450px;
+        min-height: 570px;
     }
 }
 @media (min-width: 1280px) {

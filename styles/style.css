@@ -643,7 +643,7 @@ body:has(#btlContactModal.is-open) .btl-fab {
     padding: 70px 20px 0;
 }
 .calc-section .section-header{
-    padding: 0 20px 50px;
+    padding: 10px 20px 50px;
 }
 
 .header-glow {
@@ -716,7 +716,7 @@ body:has(#btlContactModal.is-open) .btl-fab {
 
 .section-title {
     margin: 0;
-    font-size: 45px;
+    font-size: 60px;
     font-weight: 800;
     line-height: 1.15;
     letter-spacing: -0.01em;
@@ -1278,7 +1278,7 @@ body:has(#btlContactModal.is-open) .btl-fab {
 }
 .hero-info-title{
     font-family: 'Ubuntu-bold', sans-serif;
-    font-size: 49px;
+    font-size: 54px;
     font-weight: 400;
 
 }

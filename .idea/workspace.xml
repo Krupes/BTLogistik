@@ -6,9 +6,12 @@
   <component name="ChangeListManager">
     <list default="true" id="bcba9d45-d510-458f-a7c7-04c95d69bbf9" name="Changes" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/about/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/about/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/catalog/warehouse/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/catalog/warehouse/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/index.html" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/about.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles/about.css" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/styles/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles/style.css" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/styles/warehouse.css" beforeDir="false" afterPath="$PROJECT_DIR$/styles/warehouse.css" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -119,7 +122,10 @@
       <workItem from="1794945051354" duration="5381000" />
       <workItem from="1795031272261" duration="888000" />
       <workItem from="1795120768185" duration="3284000" />
-      <workItem from="1795204446079" duration="1414000" />
+      <workItem from="1795204446079" duration="1939000" />
+      <workItem from="1795377079607" duration="1077000" />
+      <workItem from="1796148584668" duration="3951000" />
+      <workItem from="1796156760641" duration="4793000" />
     </task>
     <servers />
   </component>
